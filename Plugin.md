@@ -56,7 +56,7 @@ This is the most important part of the plugin. Replace `ExampleWidget` with your
     );
   }
 ```
-These two methods complement the widget, allowing it to use types. The getDataTypes method is required for any inputs which you wish to give the widget such as `Double`, `String`, or a custom type.
+These two methods complement the widget, allowing it to use types. The getDataTypes method is required for any inputs which you wish to give the widget such as `Double`, `String`, or a custom type. getDefaultComponents is rather self-explanatory, and typically useless.
 
 
 # Full File
