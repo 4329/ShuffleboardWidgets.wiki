@@ -2,5 +2,5 @@ Welcome to the ShuffleboardWidgets wiki!
 
 ## Contents
 - [Plugin](Plugin)
-- [Widget]()
-- [FXML]()
+- [Widget](Widget)
+- [FXML](FXML)
