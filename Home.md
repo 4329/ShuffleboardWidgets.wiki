@@ -1,6 +1,6 @@
 Welcome to the ShuffleboardWidgets wiki!
 
 ## Contents
-- [Plugin]()
+- [Plugin](Plugin)
 - [Widget]()
 - [FXML]()
