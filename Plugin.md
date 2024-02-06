@@ -25,6 +25,7 @@ Intellisense doesn’t work in the widget zone, so you’ll have to type them in
 ```
 This basically doesn’t matter, just ensure that the name is unique from other plugins.
 
+
 # Inside the Class
 
 ## Get Components
@@ -56,6 +57,7 @@ This is the most important part of the plugin. Replace `ExampleWidget` with your
   }
 ```
 These two methods complement the widget, allowing it to use types. The getDataTypes method is required for any inputs which you wish to give the widget such as `Double`, `String`, or a custom type.
+
 
 # Full File
 ```Java
