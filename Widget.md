@@ -4,6 +4,8 @@
 @ParametrizedController("ExampleWidget.fxml")
 ```
 The name in description determines the name of a widget, and dataTypes determines which types the widget can use; even primitives should be included.
+> [!NOTE]
+> If using any numerical primitive, add the wrapper class `Number` instead of any single primitive in order to accept them all.
 
 ParameterizedController connects the class to your fxml file using just the name by magic which we do not yet understand.
 
@@ -30,7 +32,7 @@ To reference nodes in the fxml file, create a variable with the FXML annotation,
 The lambda function inside runs whenever something like setDouble() is used. To ensure that the proper type is given, add an if statement inside of everything else, and cast cur to the desired type.
 ```Java
 if (cur instance of Type) {
-  node.set((Type) cur)
+  node.setTYPE((Type) cur)
 }
 ```
 if using Number, then cast to Number, and call getTYPEValue() from the resulting object for your desired primitive.
