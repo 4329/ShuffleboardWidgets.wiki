@@ -58,6 +58,14 @@ This is the most important part of the plugin. Replace `ExampleWidget` with your
 ```
 These two methods complement the widget, allowing it to use custom types. The getDataTypes method is required for any custom types which you want the widget to use. getDefaultComponents is rather self-explanatory, and typically useless.
 
+# Debugging
+As has been mentioned before, fxml files don’t report errors in vscode. If Shuffleboard loads properly, yet the widget pane stops showing widgets right before yours, then it’s likely an fxml error. Enter the ~/Shuffleboard directory, which contains .txt files logging every error. Scroll down to the most recent log, and open it. Within that file you’ll find some error with the fxml loader. Scroll past that error, and you’ll see actually useful information.
+<details>
+<summary>Example</summary>
+```
+wip
+```
+</details>
 
 # Full File
 ```Java
