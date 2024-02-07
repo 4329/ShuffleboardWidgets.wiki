@@ -4,7 +4,7 @@
 @ParametrizedController("ExampleWidget.fxml")
 ```
 The name in description determines the name of a widget, and dataTypes determines which types the widget can use; even primitives should be included.
-> [!NOTE]
+> [!TIP]
 > If using any numerical type, add the wrapper class `Number` instead of any single primitive in order to accept them all.
 
 ParameterizedController connects the class to your fxml file using just the name by magic which we do not yet understand.
