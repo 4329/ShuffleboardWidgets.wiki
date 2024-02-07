@@ -14,7 +14,7 @@ import java.util.Map;
 ```
 Intellisense doesn’t work in the widget zone, so you’ll have to type them in manually. These are the basic ones required.
 
-## Description Tag
+## Description Annotation
 ```Java
 @Description(
     group = "com.example",
@@ -23,7 +23,7 @@ Intellisense doesn’t work in the widget zone, so you’ll have to type them in
     summary="Widget which is an example"
 )
 ```
-This basically doesn’t matter, just ensure that the name is unique from other plugins.
+This shouldn’t affect anything in the widget, just ensure that the name is unique from other plugins.
 
 
 # Inside the Class
@@ -56,7 +56,7 @@ This is the most important part of the plugin. Replace `ExampleWidget` with your
     );
   }
 ```
-These two methods complement the widget, allowing it to use types. The getDataTypes method is required for any inputs which you wish to give the widget such as `Double`, `String`, or a custom type. getDefaultComponents is rather self-explanatory, and typically useless.
+These two methods complement the widget, allowing it to use types. The getDataTypes method is required for any custom types which you want the widget to use. getDefaultComponents is rather self-explanatory, and typically useless.
 
 
 # Full File
