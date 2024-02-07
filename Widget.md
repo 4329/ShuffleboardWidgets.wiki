@@ -37,3 +37,22 @@ if (cur instance of Type) {
 }
 ```
 if using `Number`, then cast to `Number`, and call `getTYPEValue()` from the resulting object for your desired primitive.
+
+# Settings
+```Java
+@Override
+  public List<Group> getSettings() {
+    return ImmutableList.of(
+
+    );
+  }
+```
+This method provides the settings which will be useable in the ‘properties’ window of a widget.
+
+```Java
+Group.of(“Header Name”,
+    “Setting name1”, Property1, Type1.class,
+    “Setting name2”, Property2, Type2.class
+    …)
+```
+Each section should have its own `Group.of()` within the list, with each setting having its own key, property, and type.
