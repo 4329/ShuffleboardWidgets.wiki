@@ -14,7 +14,7 @@ The `name` parameter determines the name of a widget in Shuffleboard, and `dataT
   @FXML
   private Pane root;
 ```
-To reference nodes in the fxml file, create a variable with the FXML annotation, and give make its name the same as that node’s `fx:id`.
+To reference nodes in the fxml file, create a variable with the FXML annotation, and give make its name the same as that node’s fx:id.
 
 ## Initialize Method
 ```Java
