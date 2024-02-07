@@ -28,7 +28,7 @@ Anything between `>` and `</Pane>` will be included in the widget. Also remember
       fx:controller="com.example.simplewidget.widget.ExampleWidget"
       fx:id="root"
       minWidth="96" minHeight="96">
-<Label fx:id=“label”/>
+    <Label fx:id=“label”/>
 </Pane>
 ```
 > [!NOTE]
