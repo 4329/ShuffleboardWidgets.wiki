@@ -43,9 +43,7 @@ Anything between `>` and `</Pane>` will be included in the widget. Also remember
 As has been mentioned before, fxml files don’t report errors in vscode. If Shuffleboard loads properly, yet the widget pane stops showing widgets right before yours, then it’s likely an fxml error. Enter the ~/Shuffleboard directory, which contains .txt files logging every error. Scroll down to the most recent log, and open it. Within that file you’ll find some error with the fxml loader. Scroll past that error, and you’ll see actually useful information.
 <details>
 <summary>Example</summary>
-```Java
 wip
-```
 </details>
 
 # Full File
