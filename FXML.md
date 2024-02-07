@@ -21,10 +21,7 @@
 ```
 The xmlns and xmlns:fx properties should be the same in every base pane, along with the fx:id of root. fx:controller should contain the path to your Widget file using ‘.’ instead of ‘/‘. Lastly, 96 is the size of one square in shuffleboard, with multiples being as expected.
 > [!NOTE]
-> javafx.scene.layout.Pane may also be replaced with anything which extends it. Most widgets use VBox
-> ```xml
-> <VBox>
-> ```
+> `javafx.scene.layout.Pane` may also be replaced with anything which extends it. Most widgets use `javafx.scene.layout.VBox`.
 
 
 ## Pane Children
