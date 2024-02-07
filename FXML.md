@@ -9,7 +9,7 @@
 > [!IMPORTANT]
 > These imports don’t report errors, and must be added manually, so be very careful, especially in the difference between `javafx.scene.control` and `javafx.scene.layout`
 
-# Main Pane
+# Main Body
 ## Basic Pane
 ```xml
 <Pane xmlns="http://javafx.com/javafx"
