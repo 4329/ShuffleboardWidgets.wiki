@@ -1,8 +1,33 @@
 # Upper Section
 ```xml
 <?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.TextField?>
+```
+> [!CAUTION]
+> These imports don’t report errors, and must be added manually, so be very careful, especially in the difference between `javafx.scene.control` and `javafx.scene.layout`
+
+# Main Pane
+## Basic Pane
+```xml
+<Pane xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.simplewidget.widget.ExampleWidget"
+      fx:id="root"
+      minWidth="96" minHeight="96">
+</Pane>
+```
+The xmlns and xmlns:fx properties should be the same in every base pane, along with the fx:id of root. fx:controller should contain the path to your Widget file using ‘.’ instead of ‘/‘. Lastly, 96 is the size of one square in shuffleboard, with multiples being as expected. The Pane may also be replaced with anything which extends it.
+## Pane Children
+Anything between `>` and `</Pane>` will be included in the widget. Any valid javafx node will also be valid in this fxml file. For example,
+```xml
+<Pane xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.simplewidget.widget.ExampleWidget"
+      fx:id="root"
+      minWidth="96" minHeight="96">
+<Label fx:id=“label”/>
+</Pane>
 ```
