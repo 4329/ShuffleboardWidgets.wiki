@@ -21,10 +21,7 @@
 ```
 The xmlns and xmlns:fx properties should be the same in every base pane, along with the fx:id of root. fx:controller should contain the path to your Widget file using ‘.’ instead of ‘/‘. Lastly, 96 is the size of one square in shuffleboard, with multiples being as expected. The Pane may also be replaced with anything which extends it.
 ## Pane Children
-Anything between `>` and `</Pane>` will be included in the widget. Also remember to set the fx:id for nodes which you plan to use in the Widget.java file.
-> [!NOTE]
-> Any valid Javafx node will also be valid for shuffleboard.
-For example,
+Anything between `>` and `</Pane>` will be included in the widget. Also remember to set the fx:id for nodes which you plan to use in the Widget.java file. For example,
 ```xml
 <Pane xmlns="http://javafx.com/javafx"
       xmlns:fx="http://javafx.com/fxml"
@@ -34,3 +31,5 @@ For example,
 <Label fx:id=“label”/>
 </Pane>
 ```
+> [!NOTE]
+> Any valid Javafx node will also be valid for shuffleboard.
