@@ -6,6 +6,5 @@ Welcome to the ShuffleboardWidgets wiki!
 - [FXML](FXML)
 
 &nbsp;
-
 > [!NOTE]
 > This wiki assumes a basic understanding of Java. If you do not possess this, try [codecademy](https://www.codecademy.com/)
