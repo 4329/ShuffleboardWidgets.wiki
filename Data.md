@@ -67,7 +67,7 @@ public class ExampleData extends ComplexData<ExampleData> {
     }
 
     public ExampleData(Map<String, Object> map) {
-        this((double) map.getOrDefault("example”, example));
+        //this((double) map.getOrDefault("example”, example));
     }
 
     @Override
