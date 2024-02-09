@@ -22,7 +22,7 @@ SimpleAnnotatedWidget needs an input type in angle brackets, or `Object` if many
   @FXML
   private Pane root;
 ```
-To reference nodes in the fxml file, create a variable with the FXML annotation, and make its name the same as that node’s fx:id. 
+To reference nodes in the fxml file, create a variable with the FXML annotation, and make its name the same as that node’s fx:id.
 
 ## Initialize Method
 ```Java
