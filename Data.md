@@ -92,8 +92,20 @@ public class ExampleData extends ComplexData<ExampleData> {
 public class ExampleWidget extends SimpleAnnotatedWidget<ExampleType> {
 …
     @FXML
+    private TextField exampleText;
+…
+    @FXML
+    private void initialize() {
+        dataProperty().addListener((__, prev, cur) -> {
+            if (cur != null) {
+                exampleText.setText((String)cur);
+            }
+        });
+    }
+
+    @FXML
     public void setExample() {
-       setData(getData().withExample(exampleText.getText()));
+        setData(getData().withExample(exampleText.getText()));
     }
 …
 }
