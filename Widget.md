@@ -37,7 +37,7 @@ To reference nodes in the fxml file, create a variable with the FXML annotation,
 ```
 The method itself runs when Shuffleboard starts, before any widgets are placed. The lambda function inside runs whenever something like `setDouble()` is used. To ensure that the proper type is given, add an if statement inside of everything else, and cast cur to the desired type.
 ```Java
-if (cur instance of Type) {
+if (cur instanceof Type) {
   node.setTYPE((Type) cur)
 }
 ```
