@@ -48,3 +48,43 @@ This method has the @FXML annotation, allowing the fxml file to access it like s
 <TextField fx:id="exampleText" onAction="#setExample"/>
 ```
 The onAction property can be set to a method from the Widget.java file via #methodName, so that any change to the node will also affect your custom type.
+
+# Full File
+```Java
+
+package com.example.simplewidget.data;
+
+import edu.wpi.first.shuffleboard.api.data.ComplexData;
+import java.util.Map;
+import java.util.Objects;
+
+public class ExampleData extends ComplexData<ExampleData> {
+
+    private final double example;
+
+    public ExampleData(double example) {
+        this.example = example;
+    }
+
+    public ExampleData(Map<String, Object> map) {
+        this((double) map.getOrDefault("example”, example));
+    }
+
+    @Override
+    public Map<String, Object> asMap() {
+        return Map.of(“example”, example);
+    }
+
+    public double getExample() {
+
+        return example;
+    }
+
+    public ExampleData withExample(double example) {
+        return new ExampleData(example);
+    }
+
+    public ExampleData withText(String text) {
+        return new ExampleData(sometimes, text);
+    }
+```
