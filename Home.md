@@ -5,6 +5,10 @@ Welcome to the ShuffleboardWidgets wiki!
   - [Plugin](Plugin)
   - [Widget](Widget)
   - [FXML](FXML)
+- Custom Types
+  - [Data](Data)
+  - [Type](Type)
+  - [Sendable](Sendable)
 
 &nbsp;
 > [!NOTE]
