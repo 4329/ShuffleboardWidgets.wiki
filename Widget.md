@@ -1,3 +1,4 @@
+# Upper Portion
 ## Class Annotations
 ```Java
 @Description(name = "Example Widget", dataTypes = {Number.class})
@@ -15,6 +16,7 @@ public class ExampleWidget extends SimpleAnnotatedWidget<Double> {
 ```
 SimpleAnnotatedWidget needs an input type in angle brackets, or `Object` if many different types are allowed.
 
+# Inside the Class
 ## Variable Declarations
 ```Java
   @FXML
