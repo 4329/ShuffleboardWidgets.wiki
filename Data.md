@@ -98,3 +98,9 @@ public class ExampleWidget extends SimpleAnnotatedWidget<ExampleType> {
 …
 }
 ```
+```fxml
+<VBox fx:id=“root
+…
+<TextField fx:id="exampleText" onAction="#setExample"/>
+…
+```
