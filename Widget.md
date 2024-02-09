@@ -9,6 +9,12 @@ The `name` parameter determines the name of a widget in Shuffleboard, and `dataT
 
 `ParameterizedController` connects the class to your fxml file using just the name by magic which we do not yet understand.
 
+## Widget Type
+```Java
+public class ExampleWidget extends SimpleAnnotatedWidget<Double> {
+```
+SimpleAnnotatedWidget needs an input type in angle brackets, or `Object` if many different types are allowed.
+
 ## Variable Declarations
 ```Java
   @FXML
@@ -55,4 +61,4 @@ Group.of(“Header Name”,
     “Setting name2”, Property2, Type2.class
     …)
 ```
-Each section should have its own `Group.of()` within the list, with each setting having its own key, property, and type.
+Each section should have its own `Group.of()` within the list, with every individual setting being defined by a name, property, and type.
