@@ -4,9 +4,7 @@
 @Description(name = "Example Widget", dataTypes = {Number.class})
 @ParametrizedController("ExampleWidget.fxml")
 ```
-The `name` parameter determines the name of a widget in Shuffleboard, and `dataTypes` determines which types the widget can use. Even primitives should be included.
-> [!TIP]
-> If using any numerical type, add the wrapper class `Number` instead of any single primitive in order to accept them all.
+The `name` parameter determines the name of a widget in Shuffleboard, and `dataTypes` determines which types the widget can use. Even primitives should be included. If using any numerical type, add the wrapper class `Number` instead of any single primitive in order to accept them all.
 
 `ParameterizedController` connects the class to your fxml file using just the name by magic which we do not yet understand.
 
@@ -24,7 +22,7 @@ SimpleAnnotatedWidget needs an input type in angle brackets, or `Object` if many
   @FXML
   private Pane root;
 ```
-To reference nodes in the fxml file, create a variable with the FXML annotation, and give make its name the same as that node’s fx:id.
+To reference nodes in the fxml file, create a variable with the FXML annotation, and make its name the same as that node’s fx:id. 
 
 ## Initialize Method
 ```Java
@@ -37,10 +35,7 @@ To reference nodes in the fxml file, create a variable with the FXML annotation,
     });
   }
 ```
-> [!NOTE]
-> This method runs when Shuffleboard starts, before any widgets are placed.
-
-The lambda function inside runs whenever something like `setDouble()` is used. To ensure that the proper type is given, add an if statement inside of everything else, and cast cur to the desired type.
+The method itself runs when Shuffleboard starts, before any widgets are placed. The lambda function inside runs whenever something like `setDouble()` is used. To ensure that the proper type is given, add an if statement inside of everything else, and cast cur to the desired type.
 ```Java
 if (cur instance of Type) {
   node.setTYPE((Type) cur)
@@ -53,19 +48,13 @@ if using `Number`, then cast to `Number`, and call `getTYPEValue()` from the res
 @Override
   public List<Group> getSettings() {
     return ImmutableList.of(
-
-    );
+      Group.of(“Header Name”,
+        “Setting name1”, Property1, Type1.class,
+        “Setting name2”, Property2, Type2.class
+      );
   }
 ```
-This method provides the settings which will be useable in the ‘properties’ window of a widget.
-
-```Java
-Group.of(“Header Name”,
-    “Setting name1”, Property1, Type1.class,
-    “Setting name2”, Property2, Type2.class
-    …)
-```
-Each section should have its own `Group.of()` within the list, with every individual setting being defined by a name, property, and type.
+This method provides the settings which will be useable in the ‘properties’ window of a widget. Each section should have its own `Group.of()` within the list, with every individual setting being defined by a name, property, and type. Properties are a special kind of variable within fxml that can run specific code when set. Properties, therefore, are how the settings you create will actually affect a widget.
 
 &nbsp;
 # Full File
