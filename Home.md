@@ -1,9 +1,10 @@
 Welcome to the ShuffleboardWidgets wiki!
 
 ## Contents
-- [Plugin](Plugin)
-- [Widget](Widget)
-- [FXML](FXML)
+- Basic Widgets
+  - [Plugin](Plugin)
+  - [Widget](Widget)
+  - [FXML](FXML)
 
 &nbsp;
 > [!NOTE]
