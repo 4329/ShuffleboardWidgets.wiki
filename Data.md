@@ -88,3 +88,11 @@ public class ExampleData extends ComplexData<ExampleData> {
         return new ExampleData(sometimes, text);
     }
 ```
+```Java
+public class ExampleWidget extends SimpleAnnotatedWidget<ExampleType> {
+…
+@FXML
+public void setExample() {
+   setData(getData().withExample(exampleText.getText()));
+}
+```
