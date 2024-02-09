@@ -1,10 +1,10 @@
-# Variables
+## Variable Declarations
 ```Java
 private final double example
 ```
 The data class contains data, with type controlling how it’s used. Variables declared here store the data for a type, and should be final because a new instance of data will be created each time it’s changed.
 
-# Constructors
+## Constructors
 ```Java
 public SometimesTextData(double example) {
     this.example = example;
@@ -16,7 +16,6 @@ public SometimesTextData(Map<String, Object> map) {
 ```
 A data type should have two constructors. The first will be used generally, whenever a new data needs to be created. The second, however, must take a `Map<String, Object>`, so it can be used when connecting data to networktables. The specialized constructor will call the general constructor with this(), and cast `map.getOrDefault(“variableName”, defaultValue)` to the arguments of your general constructor.
 
-# Typical Methods
 ## As Map
 ```Java
 @Override
